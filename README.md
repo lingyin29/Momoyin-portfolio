@@ -2,9 +2,6 @@
 
 An interactive, single-page portfolio built by **Momoyin** (`ui.momoyin`) — Frontend Web Developer, UI/UX Designer, and Interactive 3D creator. Designed to turn bold ideas into things you can touch, click, squish, and play with.
 
-**Live Site:** [Add your Vercel URL here]  
-**Contact:** lingyin1997@gmail.com
-
 ---
 
 ## Highlights & Interactions
