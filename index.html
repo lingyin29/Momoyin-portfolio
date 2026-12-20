@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Momoyin, frontend web developer. Explore my websites, apps and interactive designs.">
+  <title>Momoyin — Frontend Developer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23ff31b0' width='32' height='32' rx='12'/%3E%3Cpath d='M6 23V10q0-4 3-2l7 9 7-9q3-2 3 2v13' fill='none' stroke='%23f4ffa5' stroke-linecap='round' stroke-width='4'/%3E%3C/svg%3E">
+  <script>
+    // Restore the last choice before paint, including when opened directly from disk.
+    try {
+      if (localStorage.getItem('momoyin-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="about.css">
+  <script defer src="libs/three.min.js"></script>
+  <script defer src="libs/matter.min.js"></script>
+  <script defer src="scripts/site.js"></script>
+  <script defer src="scripts/letters.js"></script>
+  <script defer src="scripts/fallback.js"></script>
+  <script defer src="scripts/jelly.js"></script>
+  <script defer src="scripts/bulb.js"></script>
+  <script defer src="scripts/tube.js"></script>
+  <script defer src="scripts/heading.js"></script>
+  <script defer src="scripts/play.js"></script>
+  <script defer src="scripts/about.js"></script>
+  <script defer src="scripts/contact.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+  </svg>
+  <main>
+    <section id="home" aria-label="Introduction">
+      <nav aria-label="Main">
+        <div class="nav-links"><a href="#projects">Projects</a><a href="#about">About</a></div>
+        <div class="brand">
+          <a href="#home" class="wordmark">Momoyin</a>
+          <button id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+            <svg class="bulb-fallback" aria-hidden="true" viewBox="0 0 56 72">
+              <path d="M28 0v16" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="28" cy="17" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <rect x="20" y="19" width="16" height="12" rx="5" fill="var(--cap)"/>
+              <path d="M21 23h14m-14 4h14" stroke="#fff" stroke-opacity=".5" stroke-linecap="round"/>
+              <path d="M21 30C21 36 12 39 12 48a16 16 0 0 0 32 0C44 39 35 36 35 30Z" fill="var(--glass)" stroke="var(--cap)" stroke-width="1.4"/>
+              <path d="M25 33v12l-3 4q6 6 12 0l-3-4V33" fill="none" stroke="var(--cap)" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M20 42q-4 4-2 10" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <canvas aria-hidden="true" hidden></canvas>
+          </button>
+        </div>
+        <a class="talk" href="#contact">Let's talk <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </nav>
+      <div class="intro">
+        <h1><span>I make user-centred</span>
+          <span>websites and apps</span>
+          <span>that convert.</span></h1>
+        <p>Hi, I'm Momoyin, a frontend web developer with a curious mind. Squeeze the tube and my work comes out.</p>
+        <div class="actions">
+          <button class="pill primary" id="squeeze" type="button" hidden>Squeeze out my work</button>
+          <a class="pill" href="#projects">See all projects <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+        </div>
+      </div>
+      <div id="shadow" aria-hidden="true"></div>
+      <canvas id="playground" aria-hidden="true"></canvas>
+      <div id="tube" aria-hidden="true"></div>
+      <div id="hint" hidden aria-hidden="true">
+        <svg viewBox="0 0 98 77" fill="none">
+          <path d="M90 68C55 72 26 57 39 39 50 24 65 44 49 52 30 61 10 33 14 6M4 22 14 5l12 15"/>
+        </svg>
+        Hold to squeeze
+      </div>
+      <div id="pieces" role="group" aria-label="Explore projects and skills"></div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">
+        <span>my projects</span>
+        <canvas aria-hidden="true"></canvas>
+      </h2>
+      <p>Websites, apps, and designs I've built. Click one to play with it.</p>
+      <div id="keyboard"></div>
+    </section>
+
+    <section id="about" aria-label="About me">
+      <div class="about-copy">
+        <h2>I turn bold ideas into things you can
+          <span class="touch-slot"><button type="button">touch</button><span aria-hidden="true">Ouchh!</span></span>,
+          <button class="jelly-click" type="button">click</button> and
+          <span class="play-slot"><button type="button">play<i></i><i></i></button></span> with.</h2>
+        <p>We talk, I sketch, then I build and launch. After that I polish it until it feels good.</p>
+        <p>I work across UI/UX, interaction, motion and prototyping, with Figma, Framer, Codex, React and 3D.</p>
+        <p>I share small steps often, so you always know how it's going.</p>
+      </div>
+      <div class="balloon-stage" role="group" aria-label="Pop the balloons and toss the skills">
+        <canvas aria-hidden="true"></canvas>
+      </div>
+    </section>
+
+    <section id="contact" aria-label="Contact">
+      <div class="finale">
+        <button type="button" class="mailbox" aria-label="Open recruiter invitation" aria-haspopup="dialog">
+          <canvas aria-hidden="true"></canvas>
+          <span aria-hidden="true">💌</span>
+        </button>
+        <div class="hire-copy">
+          <h2>Let’s work together.</h2>
+          <div class="hire-stage">
+            <button type="button" class="hire" aria-haspopup="dialog">Hire Me!</button>
+            <span class="later-slot">
+              <button type="button" class="later"><span>Maybe Later</span></button>
+              <span class="reply" aria-live="polite"></span>
+            </span>
+          </div>
+        </div>
+        <a class="contact-email" data-mail></a>
+      </div>
+      <dialog class="invitation" aria-labelledby="invite-title">
+        <button type="button" class="tuck" aria-label="Close invitation">×</button>
+        <div class="stamp" aria-hidden="true">♥</div>
+        <span class="mail-badge">YOU'VE GOT MAIL</span>
+        <h2 id="invite-title">Let's build something unforgettable!</h2>
+        <p>Momoyin — Frontend Web Developer, UI/UX, Figma &amp; Interactive 3D. Ready to join your team!</p>
+        <a class="address" data-mail></a>
+        <div class="mail-actions">
+          <button type="button" class="hire copy" aria-live="polite" autofocus>Copy Email</button>
+          <a class="compose">Open Mail App</a>
+        </div>
+        <div class="copy-toast" role="status"></div>
+      </dialog>
+    </section>
+  </main>
+  <footer>
+    <span>© 2026 Momoyin. Curated by ui.momoyin</span>
+    <a href="#home">Back to top
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 15V3m-6 6 6-6 6 6"/>
+      </svg>
+    </a>
+  </footer>
+  <aside id="preview" aria-labelledby="preview-name" role="dialog" hidden>
+    <button class="close" aria-label="Close preview">×</button>
+    <img alt="" hidden>
+    <h3 id="preview-name"></h3>
+    <p></p>
+    <div class="cta"></div>
+  </aside>
+  <dialog id="card" aria-label="Trading card">
+    <button class="close" aria-label="Close 3D card" autofocus>×</button>
+    <button class="stage" type="button">
+      <img alt="" draggable="false">
+      <span class="speech">Click me</span>
+    </button>
+    <span class="speech ouch" aria-hidden="true" hidden>Ouchhh!</span>
+    <div class="card-tools" hidden>Pull &amp; squish me! <button type="button">Reset card</button></div>
+  </dialog>
+</body>
+</html>
